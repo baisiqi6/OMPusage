@@ -1,5 +1,7 @@
 # OMPusage
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 OMPusage 是一个 [Oh My Pi](https://github.com/can1357/oh-my-pi) 本地扩展，在编辑器下方集中显示当前会话、本机今日 Token 用量，以及 DeepSeek、GLM、Kimi、MiniMax 的官方额度与重置时间。
 
 ## 功能
@@ -50,4 +52,4 @@ bun run build
 
 ## License
 
-本项目基于 [MIT License](./LICENSE) 开源。
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)。
